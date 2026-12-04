@@ -1,0 +1,9 @@
+[submodule "Memory_Hierarchy/cache-replacement-policies"]
+	path = Memory_Hierarchy/cache-replacement-policies
+	url = https://github.com/SorayaMobaraki/cache-replacement-policies.git
+[submodule "on-chip-interconnects"]
+	path = on-chip-interconnects
+	url = https://github.com/SorayaMobaraki/on-chip-interconnects.git
+[submodule "peripheral-interfaces"]
+	path = peripheral-interfaces
+	url = https://github.com/SorayaMobaraki/peripheral-interfaces.git
